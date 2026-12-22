@@ -66,7 +66,7 @@ I build Kubernetes platforms that can be recreated from Git, and I explain them 
 ## Projects
 
 - 🤖 [polaris-ai-platform](https://github.com/arash00009/polaris-ai-platform): GitOps platform for an AI service. FastAPI, Trivy/SBOM, Helm across dev/staging/prod, Argo CD from a separate [config repo](https://github.com/arash00009/polaris-gitops), Prometheus metrics and OpenTelemetry logs in Grafana. Built with an AI assistant (Claude) that I review *(in progress)*
-- 🔭 [flux-observability-platform](https://github.com/arash00009/flux-observability-platform): my thesis. Metrics, logs and traces on Kubernetes, reconciled by FluxCD
+- 🔭 **GitOps observability platform** (private, shown on request): my thesis. Metrics, logs and traces on Kubernetes, reconciled by FluxCD
 - 🐝 [HiveBox](https://github.com/arash00009/End-to-End-hand-on-project): Python API from code to cluster with Docker, GitHub Actions, Helm and Argo CD
 - ⚙️ [terraform-k8s-platform](https://github.com/arash00009/terraform-k8s-platform): Kind clusters with modular Terraform, HCP Terraform state, dev/prod and FluxCD
 - 📖 [guestbook-CICD](https://github.com/arash00009/guestbook-CICD): school project on OpenShift. The app code came with the course; I built the images, manifests, CI and Argo CD deployment
