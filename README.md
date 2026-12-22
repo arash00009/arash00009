@@ -1,5 +1,3 @@
-# Junior DevOps Engineer
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF41&width=435&lines=Junior+DevOps+Engineer;GitOps+%7C+Kubernetes+%7C+Terraform;Building+reliable+infrastructure)](https://git.io/typing-svg)
 
 <div align="center">
@@ -24,7 +22,7 @@ I build Kubernetes platforms that can be recreated from Git, and I explain them 
 - Career changer: sociology degree and almost three years as a career counsellor, then a DevOps Engineer diploma (Lernia, June 2026)
 - Thesis and internship at **Cloudist AB**: a GitOps-based observability platform on Kubernetes (FluxCD + LGTM)
 - I learn by building, and I write down what broke and how I fixed it, not only what worked
-- Founder of Syvbyrån AB
+- Previously founded Syvbyrån AB, a small career-advice company (2023–2024, now closed)
 
 ---
 
@@ -67,11 +65,11 @@ I build Kubernetes platforms that can be recreated from Git, and I explain them 
 
 ## Projects
 
-- 🤖 [polaris-ai-platform](https://github.com/arash00009/polaris-ai-platform): GitOps platform for an AI service. FastAPI, Trivy/SBOM, Helm across dev/staging/prod, Argo CD from a separate [config repo](https://github.com/arash00009/polaris-gitops), Prometheus metrics and OpenTelemetry logs in Grafana *(in progress)*
+- 🤖 [polaris-ai-platform](https://github.com/arash00009/polaris-ai-platform): GitOps platform for an AI service. FastAPI, Trivy/SBOM, Helm across dev/staging/prod, Argo CD from a separate [config repo](https://github.com/arash00009/polaris-gitops), Prometheus metrics and OpenTelemetry logs in Grafana. Built with an AI assistant (Claude) that I review *(in progress)*
 - 🔭 [flux-observability-platform](https://github.com/arash00009/flux-observability-platform): my thesis. Metrics, logs and traces on Kubernetes, reconciled by FluxCD
 - 🐝 [HiveBox](https://github.com/arash00009/End-to-End-hand-on-project): Python API from code to cluster with Docker, GitHub Actions, Helm and Argo CD
 - ⚙️ [terraform-k8s-platform](https://github.com/arash00009/terraform-k8s-platform): Kind clusters with modular Terraform, HCP Terraform state, dev/prod and FluxCD
-- 📖 [guestbook-CICD](https://github.com/arash00009/guestbook-CICD): three-tier app on OpenShift (Go, Nginx, PostgreSQL, Redis) with GitHub Actions to Quay.io and Argo CD
+- 📖 [guestbook-CICD](https://github.com/arash00009/guestbook-CICD): school project on OpenShift. The app code came with the course; I built the images, manifests, CI and Argo CD deployment
 - 🌿 [greenops-cost-estimator](https://github.com/arash00009/greenops-cost-estimator): small API that estimates cloud cost and CO2 per region
 
 ---
