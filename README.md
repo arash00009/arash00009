@@ -7,7 +7,9 @@
 
 I build Kubernetes platforms that can be recreated from Git, and I explain them so other people understand them.
 
-📍 Skåne, Sweden · Moving to Alvesta in January 2027 · Ready to relocate wherever the job is, or work remote
+🇬🇧 English · [🇸🇪 Svenska](README.sv.md)
+
+📍 Alvesta, Sweden (moving January 2027) · Ready to relocate wherever the job is, or work remote
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/arash-rahimi92)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:arash_rahimi92@hotmail.com)
@@ -19,8 +21,8 @@ I build Kubernetes platforms that can be recreated from Git, and I explain them 
 
 ## About me
 
-- Career changer: sociology degree and almost three years as a career counsellor, then a DevOps Engineer diploma (Lernia, June 2026)
-- Thesis and internship at **Cloudist AB**: a GitOps-based observability platform on Kubernetes (FluxCD + LGTM)
+- Career changer: bachelor's degree in sociology and almost three years as a career counsellor, then a DevOps Engineer diploma (Lernia, June 2026)
+- Thesis and internship at **Cloudist AB**: a GitOps-based observability platform on Kubernetes (FluxCD + LGTM) that the development team uses today
 - I learn by building, and I write down what broke and how I fixed it, not only what worked
 - Previously founded Syvbyrån AB, a small career-advice company (2023–2024, now closed)
 
@@ -29,7 +31,7 @@ I build Kubernetes platforms that can be recreated from Git, and I explain them 
 ## What I'm working on
 
 - **Polaris AI Platform**: GitOps delivery and observability for an AI service (Argo CD, Helm, OpenTelemetry)
-- Preparing for the CKA (Certified Kubernetes Administrator)
+- **GreenOps Sweden** ([greenops.se](https://greenops.se)): my own early-stage web service for cloud cost and carbon footprint
 - Terraform: modules, remote state and multiple environments
 
 ---
@@ -69,7 +71,7 @@ I build Kubernetes platforms that can be recreated from Git, and I explain them 
 - 🔭 **GitOps observability platform** (private, shown on request): my thesis. Metrics, logs and traces on Kubernetes, reconciled by FluxCD
 - 🐝 [HiveBox](https://github.com/arash00009/End-to-End-hand-on-project): Python API from code to cluster with Docker, GitHub Actions, Helm and Argo CD
 - ⚙️ [terraform-k8s-platform](https://github.com/arash00009/terraform-k8s-platform): Kind clusters with modular Terraform, HCP Terraform state, dev/prod and FluxCD
-- 📖 [guestbook-CICD](https://github.com/arash00009/guestbook-CICD): school project on OpenShift. The app code came with the course; I built the images, manifests, CI and Argo CD deployment
+- 📖 [guestbook-CICD](https://github.com/arash00009/Guestbook-Application---Cloud-Native-Implementation-with-ArgoCD): school project on OpenShift. The app code came with the course; I built the images, manifests, CI and Argo CD deployment
 - 🌿 [greenops-cost-estimator](https://github.com/arash00009/greenops-cost-estimator): small API that estimates cloud cost and CO2 per region
 
 ---
@@ -77,11 +79,10 @@ I build Kubernetes platforms that can be recreated from Git, and I explain them 
 ## Education & courses
 
 - Higher Vocational Diploma, DevOps Engineer: Lernia, 2024–2026
-- BA in Sociology: Linnaeus University, 2017–2020
+- Bachelor's degree in Sociology: Linnaeus University, 2017–2020
 - Red Hat Academy courses: RH124, RH134, DO180, DO188
 - AWS Academy Cloud Foundations
 - Azure AZ-900 and AZ-104 course modules (exams not taken)
-- CKA: in progress
 
 ---
 
